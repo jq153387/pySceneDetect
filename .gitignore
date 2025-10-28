@@ -1,0 +1,7 @@
+# 忽略由 Python 腳本產生的輸出檔案
+/output_steps/
+
+# 忽略 Python 的虛擬環境和快取檔案
+__pycache__/
+*.pyc
+venv/
